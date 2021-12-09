@@ -1,0 +1,16 @@
+Lab 11b:
+In lab 11b, I was supposed to use the VM that I created from 11a and write certain commands on the terminal. For Grep, I made my file and was able to search for the filenames I was looking for. For man command, you would have to type man on the command line, followed by a space and a Linux command. For the Sudo command, it allows you to execute a command as another user. What I did for this was I imported commands such as "Sudo echo "Hello root!" > /root/root.txt."
+
+
+Lab 12:
+For lab 12, I downloaded a PowerShell File and collected data about the processes, services, users, groups, etc. To find and run the PowerShell program, you'd first download the link on Lab 12, then open it connecting the downloaded file to it. And how to set the Execution Policy within PowerShell to allow you to run scripts is you'd open the cmd for PowerShell, and type in commands that were listed in the lab. Then once you're done that you would submit your modified .ps1 file.
+
+
+Lab 13a:
+
+In this lab, I set the password policies to be more industry compliant. What I did was open the Local Security Policy by clicking on the start menu and then I typed "Local Security Policy" then ran it as administrator. And to protect against password guessing attacks you can set accounts to be locked after a specified number of failed login attempts. An Account Lockout Duration is the amount of time before an account is unlocked. I changed the Account Lockout Duration, Account Lockout Threshold, and reset the account lockout counter.  
+
+Lab 13b:
+
+
+
