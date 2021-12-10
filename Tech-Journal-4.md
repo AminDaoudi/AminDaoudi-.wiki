@@ -12,7 +12,7 @@ In this lab, I set the password policies to be more industry compliant. What I d
 
 Lab 13b:
 
-For lab 13b, I worked with some command-line programs in Linux. 
+For lab 13b, I worked with some command-line programs in Linux such as Chmod commands, chown, and chgrp. I was able to give the permissions that I had of controlling each code to root. Then regained my ownership of the file. Using the ls -l command, I was able to double-check that I have done everything successfully such as giving and receiving ownership of the file.  
 
 
 
