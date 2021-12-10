@@ -12,5 +12,7 @@ In this lab, I set the password policies to be more industry compliant. What I d
 
 Lab 13b:
 
+For lab 13b, I worked with some command-line programs in Linux. 
+
 
 
