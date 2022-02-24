@@ -1,0 +1,1 @@
+Firstly during the lab, I had some troubles with inputting the ips. Another trouble I had was knowing witch end numbers to use. With my classmates help, I was able to figure it out. I learned that Broadcast and network IPs aren't usable. This lab is really making sure the ips are in the correct place using CIDR and make sure they are typed correctly in to each system.  
