@@ -1,0 +1,5 @@
+1.) To create a VLANs on a switch, you would need to double click on the switch you would like to put a VLANs into, then click the tab "VLANs Database." From there, you would want to add as many VLANs, click the add button, name it then type in the number (either 10 for 1 20 for 2 and 30 for 3). Make sure all the port statuses are online so they are able to connect and send packets. That is how to create a VLANs in a switch. This allows you to send packets to all pcs connected to the switch. 
+
+2.) Configuring an interface as an Access Port is only making it send information to one location. If the switch is changed from Trunk to Access Port, it won't be able to send information all around the devices, but only one.
+
+3.) The reason we configure an interface as a Trunk port is because this specific port is used to travel to more than one VLANs. On the switch, click gigabit Ethernet on the bottoms of the ports and switch it from access to Trunk so it is able to do what I said above. Doing that to all the switches make it smooth and successful pings happen. 
